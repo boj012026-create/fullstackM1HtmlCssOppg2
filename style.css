@@ -31,15 +31,44 @@
   font-style: normal;
 }
 
-body {
+body, button {
     background-color: var(--very-light-gray);
-    font-size: 15px;
 }
 
 p {
     color: var(--transparent-white);
+    flex-grow: 0.5;
 }
 
-:heading, button {
+h2 {
     color: var(--very-light-gray);
+}
+
+.car, .car-container {
+    display: flex;
+}
+
+.car-container {
+    height: 70vh;
+    width: 70vw;
+    border-radius: 20px;
+}
+
+.car {
+    padding: 2em;
+    flex-basis: 33vw;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+    button {
+	padding: 1em;
+	border-radius: 1em;
+    }
+}
+
+#sedans {
+    background-color: var(--bright-orange);
+    button {
+	color: var(--bright-orange);
+    }
 }
