@@ -63,6 +63,7 @@ h2 {
     button {
 	padding: 1em;
 	border-radius: 1em;
+	border-style: none;
     }
 }
 
