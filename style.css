@@ -15,3 +15,15 @@
     --transparent-white: hsla(0,0%, 100%, 0.75);
     --very-light-gray: hsl(0, 0%, 95%);
 }
+
+body {
+    background-color: var(--very-light-gray);
+}
+
+p {
+    color: var(--transparent-white);
+}
+
+:heading, button {
+    color: var(--very-light-gray);
+}
