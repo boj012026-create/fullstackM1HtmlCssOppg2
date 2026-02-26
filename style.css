@@ -37,7 +37,7 @@ body, button {
 }
 
 body {
-    justify-content: center;
+    justify-content: space-around;
     align-items: center;
     height: 100vh;
 }
@@ -58,12 +58,10 @@ body, .car, .car-container {
 .car-container {
     height: 70vh;
     width: 60vw;
-
 }
 
 .car {
     padding: 2em 3em;
-    flex-basis: 33vw;
     flex-direction: column;
     align-items: start;
     justify-content: space-around;
