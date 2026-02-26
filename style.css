@@ -91,7 +91,7 @@ body, .car, .car-container {
 
 #luxury {
     background-color: var(--bright-orange);
-    border-radius: 20px 0 0 20px;
+    border-radius: 0 20px 20px 0;
     button {
 	color: var(--bright-orange);
     }
