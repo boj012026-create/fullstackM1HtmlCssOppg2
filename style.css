@@ -1,9 +1,11 @@
+/*CSS reset*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/*variables*/
 :root {
     /*Colors*/
 
@@ -17,7 +19,7 @@
     --very-light-gray: hsl(0, 0%, 95%);
 }
 
-
+/*Font classes*/
 .lexend-deca {
   font-family: "Lexend Deca", sans-serif;
   font-optical-sizing: auto;
@@ -32,6 +34,7 @@
   font-style: normal;
 }
 
+/*Tag styling*/
 body, button {
     background-color: var(--very-light-gray);
 }
@@ -51,10 +54,12 @@ h2 {
     color: var(--very-light-gray);
 }
 
+/*Everything with display flex*/
 body, .car, .car-container {
     display: flex;
 }
 
+/*class styling*/
 .car-container {
     height: 70vh;
     width: 60vw;
@@ -72,6 +77,7 @@ body, .car, .car-container {
     }
 }
 
+/*id styling*/
 #sedans {
     background-color: var(--bright-orange);
     border-radius: 10px 0 0 10px;
