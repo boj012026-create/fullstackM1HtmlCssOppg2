@@ -83,16 +83,16 @@ body, .car, .car-container {
 }
 
 #suvs {
-    background-color: var(--bright-orange);
+    background-color: var(--dark-cyan);
     button {
-	color: var(--bright-orange);
+	color: var(--dark-cyan);
     }
 }
 
 #luxury {
-    background-color: var(--bright-orange);
+    background-color: var(--very-dark-cyan);
     border-radius: 0 20px 20px 0;
     button {
-	color: var(--bright-orange);
+	color: var(--very-dark-cyan);
     }
 }
