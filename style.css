@@ -84,7 +84,6 @@ body, .car, .car-container {
 
 #suvs {
     background-color: var(--bright-orange);
-    border-radius: 20px 0 0 20px;
     button {
 	color: var(--bright-orange);
     }
